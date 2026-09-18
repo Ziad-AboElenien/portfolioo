@@ -1,47 +1,57 @@
-<div align="center">
-<img alt="Portfolio" src="https://github.com/dillionverma/portfolio/assets/16860528/57ffca81-3f0a-4425-b31d-094f61725455" width="90%">
-</div>
+# Ziad Elsayed Abo Elenien — Portfolio
 
-# Portfolio [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdillionverma%2Fportfolio)
+A personal portfolio built with **Next.js 16**, **Tailwind CSS v4**, **Motion**, and **Magic UI**.
 
-Built with next.js, [shadcn/ui](https://ui.shadcn.com/), and [magic ui](https://magicui.design/), deployed on Vercel.
+## Features
 
-# Features
+- Single config file to edit all content: [`src/data/resume.tsx`](./src/data/resume.tsx)
+- Light/Dark mode toggle
+- Animations with Motion (BlurFade)
+- Profile photo with click-to-expand lightbox
+- Dedicated CV page with live preview + download
+- Project cards with logos
+- Responsive design
 
-- Setup only takes a few minutes by editing the [single config file](./src/data/resume.tsx)
-- Built using Next.js 14, React, Typescript, Shadcn/UI, TailwindCSS, Framer Motion, Magic UI
-- Includes a blog
-- Responsive for different devices
-- Optimized for Next.js and Vercel
+## Getting Started Locally
 
-# Getting Started Locally
-
-1. Clone this repository to your local machine:
+1. Clone the repository:
 
    ```bash
-   git clone https://github.com/dillionverma/portfolio
+   git clone https://github.com/Ziad-AboElenien/portfolioo
    ```
 
-2. Move to the cloned directory
+2. Move into the directory:
 
    ```bash
-   cd portfolio
+   cd portfolioo
    ```
 
 3. Install dependencies:
 
    ```bash
-   pnpm install
+   npm install
    ```
 
-4. Start the local Server:
+4. Start the dev server:
 
    ```bash
-   pnpm dev
+   npm run dev
    ```
 
-5. Open the [Config file](./src/data/resume.tsx) and make changes
+Open [http://localhost:3000](http://localhost:3000).
 
-# License
+## Content
 
-Licensed under the [MIT license](https://github.com/dillionverma/portfolio/blob/main/LICENSE.md).
+All personal information (name, experience, projects, skills, certifications, contact links, CV) lives in [`src/data/resume.tsx`](./src/data/resume.tsx).
+Profile photo → `public/ziad.jpeg`. Project logos → `public/*.png`.
+
+## Scripts
+
+- `npm run dev` — start the development server
+- `npm run build` — create an optimized production build
+- `npm run start` — start the production server
+- `npm run lint` — run ESLint
+
+## License
+
+Built on top of the [MIT-licensed](https://github.com/dillionverma/portfolio/blob/main/LICENSE.md) Magic UI portfolio template.
